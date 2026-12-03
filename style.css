@@ -1,0 +1,451 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f8f5ef;
+  color: #292421;
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.site-header {
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #54252e;
+  line-height: 1;
+}
+
+.brand-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 43px;
+  letter-spacing: 5px;
+  font-weight: 700;
+}
+
+.brand-subtitle {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.main-nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.header-cta, .button-dark {
+  background: #54252e;
+  color: white;
+  padding: 13px 23px;
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.hero {
+  min-height: 600px;
+  padding: 90px 10%;
+  display: flex;
+  align-items: center;
+  color: white;
+  background: linear-gradient(90deg, #382322dd, #38232233),
+  url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.eyebrow {
+  color: #b99a6a;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(50px, 7vw, 85px);
+  line-height: 1;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.hero h1 em {
+  color: #e6c99a;
+}
+
+.hero-description {
+  max-width: 470px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.button-outline {
+  border: 1px solid white;
+  padding: 13px 23px;
+  font-size: 11px;
+}
+
+.section-padding {
+  padding: 85px 9%;
+}
+
+.intro, .closing-section {
+  text-align: center;
+}
+
+.intro h2, .section-heading h2,
+.process-banner h2, .closing-section h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(38px, 5vw, 58px);
+  color: #54252e;
+  line-height: 1.1;
+  margin-bottom: 22px;
+  font-weight: 500;
+}
+
+.intro > p:last-child {
+  max-width: 650px;
+  margin: auto;
+  color: #77706a;
+}
+
+.feature-section {
+  background: #eee7dc;
+  text-align: center;
+}
+
+.section-heading {
+  margin-bottom: 40px;
+}
+
+.section-heading > p:last-child {
+  color: #77706a;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  text-align: left;
+  margin-bottom: 35px;
+}
+
+.feature-card {
+  background: #f8f5ef;
+  padding-bottom: 25px;
+}
+
+.image-placeholder {
+  height: 300px;
+  background: #ded3c5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #75695d;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  text-align: center;
+}
+
+.feature-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 27px;
+  color: #54252e;
+  padding: 20px 20px 5px;
+}
+
+.feature-card p {
+  color: #77706a;
+  font-size: 13px;
+  padding: 0 20px;
+}
+
+.text-link {
+  color: #54252e;
+  border-bottom: 1px solid #a98a59;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.process-banner {
+  background: #54252e;
+  color: white;
+  text-align: center;
+}
+
+.process-banner h2 {
+  color: white;
+}
+
+.process-banner > p:not(.eyebrow) {
+  max-width: 580px;
+  margin: 0 auto 25px;
+}
+
+.button-light {
+  background: #f8f5ef;
+  color: #54252e;
+  padding: 13px 23px;
+  display: inline-block;
+  font-size: 11px;
+}
+
+.closing-section > p:not(.eyebrow) {
+  margin-bottom: 25px;
+}
+
+.site-footer {
+  background: #2e2222;
+  color: #e8ddd3;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.site-footer .brand {
+  color: #f1dfc5;
+  margin-bottom: 20px;
+}
+
+.site-footer p {
+  font-size: 12px;
+  margin: 8px;
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    justify-content: center;
+  }
+
+  .main-nav {
+    justify-content: center;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 550px;
+    padding: 65px 7%;
+  }
+
+  .section-padding {
+    padding: 65px 7%;
+  }
+}
+.brand-logo {
+  width: 170px;
+  height: auto;
+  max-height: 75px;
+  object-fit: contain;
+  display: block;
+}
+
+.site-footer .brand-logo {
+  filter: brightness(0) invert(1);
+}
+.before-after {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 12px;
+  background: #e8dfd3;
+}
+
+.before-after div {
+  position: relative;
+}
+
+.before-after img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.before-after span {
+  display: block;
+  text-align: center;
+  padding: 10px 0;
+  color: #54252e;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+/* THARO WEBSITE - ADDITIONAL SECTIONS */
+
+.journey-list {
+  max-width: 850px;
+  margin: 40px auto 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.journey-list article {
+  padding: 28px;
+  background: #eee7dc;
+  border-left: 3px solid #a98a59;
+}
+
+.journey-list article span {
+  color: #a98a59;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+}
+
+.journey-list h3,
+.collection-grid h3 {
+  color: #54252e;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 25px;
+  margin: 8px 0;
+}
+
+.journey-list p,
+.collection-grid p {
+  color: #77706a;
+  font-size: 13px;
+}
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 35px;
+  text-align: left;
+}
+
+.collection-grid article {
+  padding: 30px 24px;
+  background: #f8f5ef;
+  border-top: 2px solid #a98a59;
+}
+
+.collection-grid article p {
+  padding: 7px 0;
+  border-bottom: 1px solid #e8dfd3;
+}
+
+.price-note {
+  margin: 30px auto 0;
+  max-width: 700px;
+  color: #77706a;
+  font-size: 12px;
+  text-align: center;
+}
+
+.story-content {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.story-content h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px;
+  line-height: 1.1;
+  color: #54252e;
+  margin-bottom: 20px;
+}
+
+.story-content p {
+  color: #77706a;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.story-content img {
+  width: 100%;
+  max-height: 480px;
+  object-fit: cover;
+}
+
+.timeline {
+  margin-top: 70px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+}
+
+.timeline article {
+  padding: 20px 15px;
+  border-top: 2px solid #a98a59;
+  background: #eee7dc;
+}
+
+.timeline strong {
+  color: #54252e;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+}
+
+.timeline p {
+  color: #77706a;
+  font-size: 12px;
+}
+
+#contact {
+  background: #eee7dc;
+}
+
+#contact > p,
+#contact > a {
+  margin-bottom: 15px;
+}
+
+#contact .button {
+  margin: 15px 0 30px;
+}
+
+@media (max-width: 700px) {
+  .journey-list,
+  .collection-grid,
+  .story-content {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline {
+    grid-template-columns: 1fr;
+  }
+
+  .story-content h2 {
+    font-size: 40px;
+  }
+}
